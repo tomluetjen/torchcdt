@@ -22,14 +22,14 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 
-dependencies = ["torch>=2.2", "torchskradon>=0.1.1"]
+dependencies = ["torch>=2.2", "torchskradon>=0.2.0"]
 
 [project.optional-dependencies]
 tests = [
   "torchvision>=0.17",
   "ruff>=0.6.9",
   "scipy>=1.11",
-  "torchskradon>=0.1.1",
+  "torchskradon>=0.2.0",
   "matplotlib>=3.8",
   "pytest>=8.2",
   "pytest-benchmark>=4.0",
@@ -39,7 +39,7 @@ dev = [
   "torchvision>=0.17",
   "ruff>=0.6.9",
   "scipy>=1.11",
-  "torchskradon>=0.1.1",
+  "torchskradon>=0.2.0",
   "matplotlib>=3.8",
   "pytest>=8.2",
   "pytest-benchmark>=4.0",

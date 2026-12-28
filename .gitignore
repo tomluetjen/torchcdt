@@ -3,3 +3,7 @@ __pycache__/
 build/
 torchcdt.egg-info/
 /examples/data
+.coverage
+.pytest_cache/
+.ruff_cache/
+.benchmarks/

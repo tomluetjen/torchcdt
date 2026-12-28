@@ -11,8 +11,8 @@ repository-code: "https://github.com/tomluetjen/torchcdt"
 url: "https://pypi.org/project/torchcdt/"
 doi: "10.5281/zenodo.19799702"
 license: MIT
-version: 0.1.1
-date-released: "2026-04-26"
+version: 0.2.0
+date-released: "2026-12-28"
 keywords:
   - pytorch
   - feature-extraction
